@@ -1,0 +1,51 @@
+# Doubao merged rules
+# Sources: user's HAR-derived rules + lushier888/QX-Surge-Loon-Shadowrocket Surgefenliu/Doubao.list
+# Policy: DIRECT
+# Conservative filtering: ambiguous e-commerce endpoints, telemetry/logging, and unrelated system endpoints omitted.
+DOMAIN,access.rtc.volcvideo.com,DIRECT
+DOMAIN,access2-hl.rtc.volcvideo.com,DIRECT
+DOMAIN,accounts.feishu.cn,DIRECT
+DOMAIN,api0-normal-gl.doubao.com,DIRECT
+DOMAIN,api5-eeft-docs-lf.feishu.cn,DIRECT
+DOMAIN,api5-eeft-gateway-lf.feishu.cn,DIRECT
+DOMAIN,gecko.doubao.com,DIRECT
+DOMAIN,internal-api.feishu.cn,DIRECT
+DOMAIN,lf-developer-cdn.open-douyin.com,DIRECT
+DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com,DIRECT
+DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com,DIRECT
+DOMAIN,lf26-miniapp-base-cdn-tos.bytegecko.com,DIRECT
+DOMAIN,lf3-cdn-tos.bytegecko.com,DIRECT
+DOMAIN,lf5-webcast-cdn-tos.bytegecko.com,DIRECT
+DOMAIN,msg-frontier-lf.feishu.cn,DIRECT
+DOMAIN,p11-flow-imagex-sign.byteimg.com,DIRECT
+DOMAIN,p26-flow-imagex-sign.byteimg.com,DIRECT
+DOMAIN,p3-flow-imagex-sign.byteimg.com,DIRECT
+DOMAIN,p6-flow-imagex-sign.byteimg.com,DIRECT
+DOMAIN,settings-api.doubao.com,DIRECT
+DOMAIN,webcast-open.douyin.com,DIRECT
+DOMAIN,wss5-normal-lf.doubao.com,DIRECT
+DOMAIN,www.doubao.com,DIRECT
+DOMAIN,api.doubao.com,DIRECT
+DOMAIN,ark.cn-beijing.volces.com,DIRECT
+DOMAIN,ark.volcengine.com,DIRECT
+DOMAIN-SUFFIX,doubao-dev.com,DIRECT
+DOMAIN-SUFFIX,doubaoai.com,DIRECT
+DOMAIN-SUFFIX,doubaoapps.com,DIRECT
+DOMAIN-SUFFIX,doubaocdn.com,DIRECT
+DOMAIN-SUFFIX,doubaozhidao.com,DIRECT
+DOMAIN-SUFFIX,rtc-cn.volcengine.com,DIRECT
+DOMAIN-SUFFIX,rtc-live.volcengine.com,DIRECT
+DOMAIN-SUFFIX,rtc.volcengine.com,DIRECT
+DOMAIN-SUFFIX,rtcs.volcengine.com,DIRECT
+DOMAIN-SUFFIX,signaling.volcengine.com,DIRECT
+DOMAIN-SUFFIX,stun.volcengine.com,DIRECT
+DOMAIN-SUFFIX,stun.volces.com,DIRECT
+DOMAIN-SUFFIX,turn-cn.volcengine.com,DIRECT
+DOMAIN-SUFFIX,turn.volcengine.com,DIRECT
+DOMAIN-SUFFIX,turn.volces.com,DIRECT
+IP-ASN,138692,no-resolve
+IP-ASN,204454,no-resolve
+IP-ASN,134709,no-resolve
+IP-ASN,139070,no-resolve
+
+[End of file.]
