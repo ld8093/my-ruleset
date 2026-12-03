@@ -4,6 +4,18 @@
 
 ## 目录结构
 
+### Clash/ Clash 配置与脚本
+
+| 文件 | 用途 |
+| --- | --- |
+| `DNS防泄漏.yaml` | Clash 配置：DNS 分流防泄漏、规则集、地区代理组与分流规则 |
+| `Merge.yaml` | 合并后的 Clash 主配置 |
+| `Merge 2.yaml` | 另一版 Clash 配置副本 |
+| `doubao.yaml` | 豆包服务配置片段 |
+| `yuanbao.yaml` | 元宝服务配置片段 |
+| `Subscription link.js` | 双订阅合并脚本，按 Provider 拆分挂载到不同策略组 |
+| `覆写脚本.list` | 覆写规则脚本 |
+
 ### rules/ 规则清单
 
 | 文件 | 用途 |
@@ -16,29 +28,18 @@
 | `service/doubao-merge.list` | 豆包直连清单（HAR 提取精确域名口径） |
 | `service/yuanbao-shadowrocket.list` | 元宝直连清单（HAR 筛选口径） |
 | `service/yuanbao-merge.list` | 元宝直连清单（HAR 精确域名口径） |
-| `override/覆写脚本.list` | 覆写规则清单 |
 
-### config/ 客户端配置
+### config/ Shadowrocket 配置
 
 | 文件 | 用途 |
 | --- | --- |
-| `clash/DNS防泄漏.yaml` | Clash 配置：DNS 分流防泄漏、规则集、地区代理组与分流规则 |
 | `shadowrocket/Shadowrocket.conf` | Shadowrocket 主配置：策略组与分流规则 |
-| `merge/Merge.yaml` | 合并后的 Clash 主配置 |
-| `merge/Merge 2.yaml` | 另一版 Clash 配置副本 |
-| `merge/doubao.yaml` | 豆包服务配置片段 |
-| `merge/yuanbao.yaml` | 元宝服务配置片段 |
-
-### scripts/ 脚本
-
-| 文件 | 用途 |
-| --- | --- |
-| `Subscription link.js` | 双订阅合并脚本，按 Provider 拆分挂载到不同策略组 |
 
 ## 使用方式
 
 - **规则清单**：在主配置里通过 raw 地址引用 `rules/` 下对应清单，规则段指向对应策略组。
-- **客户端配置**：在 Clash / Shadowrocket 中导入 `config/` 下对应文件，节点使用自己的订阅。
+- **Clash 配置**：在 Clash 中导入 `Clash/` 下对应文件，节点使用自己的订阅。
+- **Shadowrocket 配置**：在 Shadowrocket 中导入 `config/shadowrocket/` 下对应文件，节点使用自己的订阅。
 - **订阅脚本**：在 Script Hub 或对应脚本环境运行，脚本内的订阅地址替换为自己的 Provider 链接。
 
 ## 备注
