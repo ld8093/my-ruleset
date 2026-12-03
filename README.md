@@ -29,17 +29,17 @@
 | `service/yuanbao-shadowrocket.list` | 元宝直连清单（HAR 筛选口径） |
 | `service/yuanbao-merge.list` | 元宝直连清单（HAR 精确域名口径） |
 
-### config/ Shadowrocket 配置
+### Shadowrocket/ 配置
 
 | 文件 | 用途 |
 | --- | --- |
-| `shadowrocket/Shadowrocket.conf` | Shadowrocket 主配置：策略组与分流规则 |
+| `Shadowrocket.conf` | Shadowrocket 主配置：策略组与分流规则 |
 
 ## 使用方式
 
 - **规则清单**：在主配置里通过 raw 地址引用 `rules/` 下对应清单，规则段指向对应策略组。
 - **Clash 配置**：在 Clash 中导入 `Clash/` 下对应文件，节点使用自己的订阅。
-- **Shadowrocket 配置**：在 Shadowrocket 中导入 `config/shadowrocket/` 下对应文件，节点使用自己的订阅。
+- **Shadowrocket 配置**：在 Shadowrocket 中导入 `Shadowrocket/` 下对应文件，节点使用自己的订阅。
 - **订阅脚本**：在 Script Hub 或对应脚本环境运行，脚本内的订阅地址替换为自己的 Provider 链接。
 
 ## 备注
