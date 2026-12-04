@@ -53,3 +53,12 @@ IP-CIDR,120.233.188.202/32,DIRECT,no-resolve
 IP-CIDR,120.241.137.250/32,DIRECT,no-resolve
 IP-CIDR,120.241.137.252/32,DIRECT,no-resolve
 IP-CIDR,162.14.20.38/32,DIRECT,no-resolve
+
+# ===== 元宝/混元后缀兜底 =====
+DOMAIN-SUFFIX,yuanbao.tencent.com,DIRECT
+DOMAIN-SUFFIX,hunyuan.tencent.com,DIRECT
+DOMAIN-SUFFIX,gtimg.com,DIRECT
+DOMAIN-SUFFIX,beacon.qq.com,DIRECT
+DOMAIN-SUFFIX,tpns.tencent.com,DIRECT
+DOMAIN-SUFFIX,byat.cn,DIRECT
+DOMAIN-SUFFIX,rumt-zh.com,DIRECT
