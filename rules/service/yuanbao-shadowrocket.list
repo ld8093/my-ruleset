@@ -1,8 +1,10 @@
-# YUANBAO ruleset - extracted from HAR
-# Default policy: DIRECT
-# Domains are exact hosts observed in requests; IPs are literal URL hosts only.
-# yuanbao - HAR筛选规则（已排除广告/统计/追踪）
-# Loon / Shadowrocket；默认策略 DIRECT
+# 元宝（Yuanbao）域名集 · Shadowrocket
+# 客户端：Shadowrocket（规则集，三段式）
+# 来源：yuanbao-merge.list 59 条，剔除纯采集域后 52 条
+# 口径：只收业务域；埋点、监控、追踪的主机及其整域后缀不收；实验配置、短信通道、设备标识保留（业务链路）
+# 排序：置于自备拦截规则之前；本表兼作业务域豁免线
+# 生成：2026-12-05  |  仓库：ld8093/my-ruleset
+DOMAIN,api.aida.qq.com,DIRECT
 DOMAIN,api.yuanbao.tencent.com,DIRECT
 DOMAIN,avatar.yuanbao.tencent.com,DIRECT
 DOMAIN,captcha.gtimg.com,DIRECT
@@ -14,11 +16,19 @@ DOMAIN,cdn-yb.icon.qq.com,DIRECT
 DOMAIN,cgi.connect.qq.com,DIRECT
 DOMAIN,compliance.tdos.qq.com,DIRECT
 DOMAIN,content.rconfig.qq.com,DIRECT
+DOMAIN,data.ab.qq.com,DIRECT
 DOMAIN,guid.tpns.tencent.com,DIRECT
 DOMAIN,log.tpns.tencent.com,DIRECT
+DOMAIN,mazu.m.qq.com,DIRECT
 DOMAIN,r.release.qq.com,DIRECT
+DOMAIN,rdelivery.qq.com,DIRECT
+DOMAIN,rmonitor.qq.com,DIRECT
+DOMAIN,smscat.byat.cn,DIRECT
+DOMAIN,snowflake.qq.com,DIRECT
 DOMAIN,static.yuanbao.tencent.com,DIRECT
 DOMAIN,t.captcha.qq.com,DIRECT
+DOMAIN,tdid.m.qq.com,DIRECT
+DOMAIN,www.qq.com,DIRECT
 DOMAIN,yuanbao.tencent.com,DIRECT
 DOMAIN,yun.tim.qq.com,DIRECT
 IP-CIDR,111.31.205.35/32,DIRECT,no-resolve
@@ -42,12 +52,7 @@ IP-CIDR,120.233.188.202/32,DIRECT,no-resolve
 IP-CIDR,120.241.137.250/32,DIRECT,no-resolve
 IP-CIDR,120.241.137.252/32,DIRECT,no-resolve
 IP-CIDR,162.14.20.38/32,DIRECT,no-resolve
-
-# ===== 元宝/混元后缀兜底 =====
 DOMAIN-SUFFIX,yuanbao.tencent.com,DIRECT
 DOMAIN-SUFFIX,hunyuan.tencent.com,DIRECT
 DOMAIN-SUFFIX,gtimg.com,DIRECT
-DOMAIN-SUFFIX,beacon.qq.com,DIRECT
 DOMAIN-SUFFIX,tpns.tencent.com,DIRECT
-DOMAIN-SUFFIX,byat.cn,DIRECT
-DOMAIN-SUFFIX,rumt-zh.com,DIRECT
