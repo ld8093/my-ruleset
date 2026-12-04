@@ -1,9 +1,4 @@
 # 元宝（Yuanbao）域名集 · Clash
-# 客户端：Clash / Mihomo（纯文本规则集，三段式）
-# 来源：yuanbao-merge.list 59 条，剔除纯采集域后 52 条
-# 口径：只收业务域；埋点、监控、追踪的主机及其整域后缀不收；实验配置、短信通道、设备标识保留（业务链路）
-# 排序：置于自备拦截规则之前；本表兼作业务域豁免线
-# 生成：2026-12-05  |  仓库：ld8093/my-ruleset
 DOMAIN,api.aida.qq.com,DIRECT
 DOMAIN,api.yuanbao.tencent.com,DIRECT
 DOMAIN,avatar.yuanbao.tencent.com,DIRECT

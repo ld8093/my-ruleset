@@ -1,10 +1,4 @@
 # 九号出行（Ninebot）域名集 · Shadowrocket
-# 客户端：Shadowrocket（规则集，三段式）
-# 来源：2026-12-04 抓包 603 条请求 / 19 个主机
-# 口径：只收业务域；埋点、监控、追踪、广告一律不收
-# 未加整域后缀 ninebot.com：其下混有埋点主机，纳入即违背口径
-# 排序：置于自备拦截规则之前；本表兼作业务域豁免线
-# 生成：2026-12-05  |  仓库：ld8093/my-ruleset
 DOMAIN,cn-cbu-gateway.ninebot.com,DIRECT
 DOMAIN,h5-bj.ninebot.com,DIRECT
 DOMAIN,api-jhcx-v6-bj.ninebot.com,DIRECT

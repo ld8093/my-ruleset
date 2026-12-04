@@ -1,9 +1,4 @@
 # 豆包（Doubao）域名集 · Loon
-# 客户端：Loon（规则集，三段式 + IP-ASN）
-# 来源：doubao-merge.list 75 条，剔除纯采集域后 61 条
-# 口径：只收业务域；埋点、监控、追踪的主机及其整域后缀不收；AB 分流与风控校验保留（业务链路）
-# 排序：置于自备拦截规则之前；本表兼作业务域豁免线
-# 生成：2026-12-05  |  仓库：ld8093/my-ruleset
 DOMAIN,abtest-ch.snssdk.com,DIRECT
 DOMAIN,access.rtc.volcvideo.com,DIRECT
 DOMAIN,access2-hl.rtc.volcvideo.com,DIRECT
