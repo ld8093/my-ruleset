@@ -48,4 +48,25 @@ IP-ASN,204454,no-resolve
 IP-ASN,134709,no-resolve
 IP-ASN,139070,no-resolve
 
-[End of file.]
+# ===== 字节/火山/豆包后缀兜底 =====
+DOMAIN-SUFFIX,doubao.com,DIRECT
+DOMAIN-SUFFIX,volcengine.com,DIRECT
+DOMAIN-SUFFIX,volces.com,DIRECT
+DOMAIN-SUFFIX,volccdn.com,DIRECT
+DOMAIN-SUFFIX,volcengineapi.com,DIRECT
+DOMAIN-SUFFIX,volcengine.cn,DIRECT
+DOMAIN-SUFFIX,volcvideo.com,DIRECT
+DOMAIN-SUFFIX,byteimg.com,DIRECT
+DOMAIN-SUFFIX,ibyteimg.com,DIRECT
+DOMAIN-SUFFIX,bytegecko.com,DIRECT
+DOMAIN-SUFFIX,snssdk.com,DIRECT
+DOMAIN-SUFFIX,zijieapi.com,DIRECT
+DOMAIN-SUFFIX,ecombdapi.com,DIRECT
+DOMAIN-SUFFIX,bytedance.com,DIRECT
+DOMAIN-SUFFIX,bytetos.com,DIRECT
+DOMAIN-SUFFIX,bytednsdoc.com,DIRECT
+DOMAIN-SUFFIX,ibytedapm.com,DIRECT
+DOMAIN-SUFFIX,douyin.com,DIRECT
+DOMAIN-SUFFIX,open-douyin.com,DIRECT
+DOMAIN-SUFFIX,feishu.cn,DIRECT
+DOMAIN-SUFFIX,bdurl.net,DIRECT
