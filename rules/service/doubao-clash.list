@@ -1,0 +1,67 @@
+# 豆包（Doubao）域名集 · Clash
+# 客户端：Clash / Mihomo（纯文本规则集，三段式）
+# 来源：doubao-merge.list 75 条，剔除纯采集域后 61 条
+# 口径：只收业务域；埋点、监控、追踪的主机及其整域后缀不收；AB 分流与风控校验保留（业务链路）
+# 排序：置于自备拦截规则之前；本表兼作业务域豁免线
+# 生成：2026-12-05  |  仓库：ld8093/my-ruleset
+DOMAIN,abtest-ch.snssdk.com,DIRECT
+DOMAIN,access.rtc.volcvideo.com,DIRECT
+DOMAIN,access2-hl.rtc.volcvideo.com,DIRECT
+DOMAIN,accounts.feishu.cn,DIRECT
+DOMAIN,api0-normal-gl.doubao.com,DIRECT
+DOMAIN,api5-eeft-docs-lf.feishu.cn,DIRECT
+DOMAIN,api5-eeft-gateway-lf.feishu.cn,DIRECT
+DOMAIN,ecom5-normal-gl2.ecombdapi.com,DIRECT
+DOMAIN,ecomuser.snssdk.com,DIRECT
+DOMAIN,ecset5-core-gl2.ecombdapi.com,DIRECT
+DOMAIN,gecko.doubao.com,DIRECT
+DOMAIN,hello.doubao-dev.com,DIRECT
+DOMAIN,internal-api-security.feishu.cn,DIRECT
+DOMAIN,internal-api.feishu.cn,DIRECT
+DOMAIN,jsb.snssdk.com,DIRECT
+DOMAIN,lf-developer-cdn.open-douyin.com,DIRECT
+DOMAIN,lf-dp.bytetos.com,DIRECT
+DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com,DIRECT
+DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com,DIRECT
+DOMAIN,lf.snssdk.com,DIRECT
+DOMAIN,lf26-miniapp-base-cdn-tos.bytegecko.com,DIRECT
+DOMAIN,lf3-cdn-tos.bytegecko.com,DIRECT
+DOMAIN,lf3-static.bytednsdoc.com,DIRECT
+DOMAIN,lf5-webcast-cdn-tos.bytegecko.com,DIRECT
+DOMAIN,msg-frontier-lf.feishu.cn,DIRECT
+DOMAIN,mssdk.doubao.com,DIRECT
+DOMAIN,p11-flow-imagex-sign.byteimg.com,DIRECT
+DOMAIN,p26-flow-imagex-sign.byteimg.com,DIRECT
+DOMAIN,p3-flow-imagex-sign.byteimg.com,DIRECT
+DOMAIN,p6-flow-imagex-sign.byteimg.com,DIRECT
+DOMAIN,polaris.zijieapi.com,DIRECT
+DOMAIN,security.snssdk.com,DIRECT
+DOMAIN,settings-api.doubao.com,DIRECT
+DOMAIN,tnc0-aliec2.zijieapi.com,DIRECT
+DOMAIN,tnc0-alisc1.zijieapi.com,DIRECT
+DOMAIN,tnc3-bjlgy.zijieapi.com,DIRECT
+DOMAIN,vcs.zijieapi.com,DIRECT
+DOMAIN,webcast-open.douyin.com,DIRECT
+DOMAIN,wss5-normal-lf.doubao.com,DIRECT
+DOMAIN,www.doubao.com,DIRECT
+DOMAIN-SUFFIX,doubao.com,DIRECT
+DOMAIN-SUFFIX,doubaoai.com,DIRECT
+DOMAIN-SUFFIX,doubao-dev.com,DIRECT
+DOMAIN-SUFFIX,doubaocdn.com,DIRECT
+DOMAIN-SUFFIX,doubaozhidao.com,DIRECT
+DOMAIN-SUFFIX,doubaoapps.com,DIRECT
+DOMAIN-SUFFIX,volcengine.com,DIRECT
+DOMAIN-SUFFIX,volces.com,DIRECT
+DOMAIN-SUFFIX,volccdn.com,DIRECT
+DOMAIN-SUFFIX,volcengineapi.com,DIRECT
+DOMAIN-SUFFIX,volcengine.cn,DIRECT
+DOMAIN-SUFFIX,volcvideo.com,DIRECT
+DOMAIN-SUFFIX,byteimg.com,DIRECT
+DOMAIN-SUFFIX,ibyteimg.com,DIRECT
+DOMAIN-SUFFIX,bytegecko.com,DIRECT
+DOMAIN-SUFFIX,ecombdapi.com,DIRECT
+DOMAIN-SUFFIX,bytedance.com,DIRECT
+DOMAIN-SUFFIX,bytetos.com,DIRECT
+DOMAIN-SUFFIX,bytednsdoc.com,DIRECT
+DOMAIN-SUFFIX,open-douyin.com,DIRECT
+DOMAIN-SUFFIX,feishu.cn,DIRECT
