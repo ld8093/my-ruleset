@@ -1,6 +1,5 @@
-# DOUBAO ruleset - extracted from HAR
+# DOUBAO ruleset - HAR exact hosts + generic suffix fallback
 # Default policy: DIRECT
-# Domains are exact hosts observed in requests; IPs are literal URL hosts only.
 DOMAIN,abtest-ch.snssdk.com,DIRECT
 DOMAIN,access.rtc.volcvideo.com,DIRECT
 DOMAIN,access2-hl.rtc.volcvideo.com,DIRECT
@@ -9,7 +8,6 @@ DOMAIN,api0-normal-gl.doubao.com,DIRECT
 DOMAIN,api5-eeft-docs-lf.feishu.cn,DIRECT
 DOMAIN,api5-eeft-gateway-lf.feishu.cn,DIRECT
 DOMAIN,dig.bdurl.net,DIRECT
-DOMAIN,dualstack-logs.amap.com,DIRECT
 DOMAIN,ecom5-normal-gl2.ecombdapi.com,DIRECT
 DOMAIN,ecomuser.snssdk.com,DIRECT
 DOMAIN,ecset5-core-gl2.ecombdapi.com,DIRECT
@@ -52,4 +50,31 @@ DOMAIN,vcs.zijieapi.com,DIRECT
 DOMAIN,webcast-open.douyin.com,DIRECT
 DOMAIN,wss5-normal-lf.doubao.com,DIRECT
 DOMAIN,www.doubao.com,DIRECT
-DOMAIN,zlink.ugsdk.cn,DIRECT
+
+# ===== 通用后缀兜底：覆盖未在 HAR 中出现的新子域 / 其他编号 CDN 节点 =====
+DOMAIN-SUFFIX,doubao.com,DIRECT
+DOMAIN-SUFFIX,doubaoai.com,DIRECT
+DOMAIN-SUFFIX,doubao-dev.com,DIRECT
+DOMAIN-SUFFIX,doubaocdn.com,DIRECT
+DOMAIN-SUFFIX,doubaozhidao.com,DIRECT
+DOMAIN-SUFFIX,doubaoapps.com,DIRECT
+DOMAIN-SUFFIX,volcengine.com,DIRECT
+DOMAIN-SUFFIX,volces.com,DIRECT
+DOMAIN-SUFFIX,volccdn.com,DIRECT
+DOMAIN-SUFFIX,volcengineapi.com,DIRECT
+DOMAIN-SUFFIX,volcengine.cn,DIRECT
+DOMAIN-SUFFIX,volcvideo.com,DIRECT
+DOMAIN-SUFFIX,byteimg.com,DIRECT
+DOMAIN-SUFFIX,ibyteimg.com,DIRECT
+DOMAIN-SUFFIX,bytegecko.com,DIRECT
+DOMAIN-SUFFIX,snssdk.com,DIRECT
+DOMAIN-SUFFIX,zijieapi.com,DIRECT
+DOMAIN-SUFFIX,ecombdapi.com,DIRECT
+DOMAIN-SUFFIX,bytedance.com,DIRECT
+DOMAIN-SUFFIX,bytetos.com,DIRECT
+DOMAIN-SUFFIX,bytednsdoc.com,DIRECT
+DOMAIN-SUFFIX,ibytedapm.com,DIRECT
+DOMAIN-SUFFIX,douyin.com,DIRECT
+DOMAIN-SUFFIX,open-douyin.com,DIRECT
+DOMAIN-SUFFIX,feishu.cn,DIRECT
+DOMAIN-SUFFIX,bdurl.net,DIRECT
