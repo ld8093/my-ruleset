@@ -2,7 +2,7 @@
 # NAME: Merge 2
 # AUTHOR: ld8093
 # REPO: https://github.com/ld8093/my-ruleset
-# UPDATED: 2026-12-01
+# UPDATED: 2026-12-09
 
 dns:
   enable: true
