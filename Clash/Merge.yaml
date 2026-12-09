@@ -1,7 +1,7 @@
 # NAME: Merge
 # AUTHOR: ld8093
 # REPO: https://github.com/ld8093/my-ruleset
-# UPDATED: 2026-11-26 02:28:33
+# UPDATED: 2026-12-09 15:28:33
 
 dns:
   enable: true
@@ -76,7 +76,7 @@ rule-providers:
     behavior: classical
     url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Google/Google.list"
     path: "./ruleset/Google.list"
-  Twitter:
+  X:
     type: http
     format: text
     interval: 86400
@@ -369,7 +369,7 @@ proxy-groups:
     lazy: true
     max-failed-times: 3
     icon: "https://github.com/blackmatrix7/ios_rule_script/blob/master/icon/qure/color/GitHub.png?raw=true"
-  - name: "Twitter"
+  - name: "X"
     type: "select"
     proxies: ["香港节点", "韩国节点", "台湾节点", "狮城节点", "日本节点", "美国节点", "全球节点"]
     include-all: false
@@ -379,7 +379,7 @@ proxy-groups:
     url: "https://www.google.com/generate_204"
     lazy: true
     max-failed-times: 3
-    icon: "https://github.com/blackmatrix7/ios_rule_script/blob/master/icon/color/twitter.png?raw=true"
+    icon: "https://raw.githubusercontent.com/ld8093/App-icon/refs/heads/main/X.png"
   - name: "Google"
     type: "select"
     proxies: ["香港节点", "韩国节点", "台湾节点", "狮城节点", "日本节点", "美国节点", "全球节点"]
@@ -460,7 +460,7 @@ rules:
   - "RULE-SET,ChatGPT,ChatGPT"
   - "RULE-SET,YouTube,YouTube"
   - "RULE-SET,Telegram,Telegram"
-  - "RULE-SET,Twitter,Twitter"
+  - "RULE-SET,X,X"
   - "RULE-SET,Facebook,Facebook"
   - "RULE-SET,TikTok,TikTok"
   - "RULE-SET,foreign,全球节点"
