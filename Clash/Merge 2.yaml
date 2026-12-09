@@ -91,7 +91,7 @@ rule-providers:
     behavior: classical
     url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Google/Google.list"
     path: "./ruleset/Google.list"
-  Twitter:
+  X:
     type: http
     format: text
     interval: 86400
@@ -460,7 +460,7 @@ proxy-groups:
     max-failed-times: 3
     icon: "https://github.com/blackmatrix7/ios_rule_script/blob/master/icon/qure/color/GitHub.png?raw=true"
 
-  - name: "Twitter"
+  - name: "X"
     type: "select"
     proxies: ["HK Node", "TW Node", "US Node", "香港节点", "韩国节点", "台湾节点", "狮城节点", "日本节点", "美国节点", "全球节点"]
     include-all: false
@@ -559,7 +559,7 @@ rules:
   - "RULE-SET,ChatGPT,ChatGPT"
   - "RULE-SET,YouTube,YouTube"
   - "RULE-SET,Telegram,Telegram"
-  - "RULE-SET,Twitter,Twitter"
+  - "RULE-SET,X,X"
   - "RULE-SET,Facebook,Facebook"
   - "RULE-SET,TikTok,TikTok"
   - "RULE-SET,foreign,全球节点"
