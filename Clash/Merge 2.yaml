@@ -2,7 +2,7 @@
 # NAME: Merge 2
 # AUTHOR: ld8093
 # REPO: https://github.com/ld8093/my-ruleset
-# UPDATED: 2026-12-09
+# UPDATED: 2026-12-16
 
 dns:
   enable: true
@@ -224,6 +224,11 @@ rule-providers:
     behavior: classical
     url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/rules/reject/REJECT.list"
     path: "./ruleset/ld8093/REJECT.list"
+
+proxy-providers:
+  NodeProvider2:
+    type: http
+    url: https://example.invalid/placeholder    
 
 proxy-groups:
   - name: "HK Node"
