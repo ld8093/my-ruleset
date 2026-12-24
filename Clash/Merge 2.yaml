@@ -2,7 +2,7 @@
 # NAME: Merge 2
 # AUTHOR: ld8093
 # REPO: https://github.com/ld8093/my-ruleset
-# UPDATED: 2026-12-16
+# UPDATED: 2026-12-24
 
 dns:
   enable: true
@@ -579,6 +579,6 @@ rules:
   - "RULE-SET,ChinaMedia,DIRECT"
   - "RULE-SET,ChinaDomain,DIRECT"
   - "GEOSITE,CN,DIRECT"
-  - "GEOIP,CN,DIRECT,no-resolve"
+  - "GEOIP,CN,DIRECT"
   - "RULE-SET,gfw,全球节点"
   - "MATCH,兜底后备"
