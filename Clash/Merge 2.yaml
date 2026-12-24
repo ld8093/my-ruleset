@@ -68,14 +68,14 @@ rule-providers:
     format: text
     interval: 86400
     behavior: classical
-    url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/rules/service/doubao-merge.list"
+    url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/rules/service/doubao-clash.list"
     path: "./ruleset/doubao.list"
   Yuanbao:
     type: http
     format: text
     interval: 86400
     behavior: classical
-    url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/rules/service/yuanbao-merge.list"
+    url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/rules/service/yuanbao-clash.list"
     path: "./ruleset/yuanbao.list"
   GitHub:
     type: http
@@ -124,8 +124,8 @@ rule-providers:
     format: text
     interval: 86400
     behavior: classical
-    url: "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaMedia.list"
-    path: "./ruleset/ChinaMedia.list"
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/ChinaMedia/ChinaMedia.list"
+    path: "./ruleset/blackmatrix7/ChinaMedia.list"
   ChinaDomain:
     type: http
     format: text
@@ -226,9 +226,12 @@ rule-providers:
     path: "./ruleset/ld8093/REJECT.list"
 
 proxy-providers:
+  MyNodeProvider:
+    type: http
+    url: https://example.invalid/placeholder
   NodeProvider2:
     type: http
-    url: https://example.invalid/placeholder    
+    url: https://example.invalid/placeholder
 
 proxy-groups:
   - name: "HK Node"
@@ -260,7 +263,7 @@ proxy-groups:
     include-all: false
     use:
       - NodeProvider2
-    filter: "(?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States"
+    filter: "(?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(?:^|[^A-Za-z])USA?(?:$|[^A-Za-z])|United States"
     url: "https://www.gstatic.com/generate_204"
     interval: 1800
     tolerance: 50
@@ -269,7 +272,9 @@ proxy-groups:
 
   - name: "香港节点"
     type: "select"
-    include-all: true
+    include-all: false
+    use:
+      - MyNodeProvider
     filter: "(?i)港|HK|hk|Hong Kong|HongKong|hongkong"
     interval: 300
     timeout: 3000
@@ -281,7 +286,9 @@ proxy-groups:
 
   - name: "日本节点"
     type: "select"
-    include-all: true
+    include-all: false
+    use:
+      - MyNodeProvider
     filter: "(?i)日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan"
     interval: 300
     timeout: 3000
@@ -293,8 +300,10 @@ proxy-groups:
 
   - name: "美国节点"
     type: "select"
-    include-all: true
-    filter: "(?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States"
+    include-all: false
+    use:
+      - MyNodeProvider
+    filter: "(?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(?:^|[^A-Za-z])USA?(?:$|[^A-Za-z])|United States"
     interval: 300
     timeout: 3000
     url: "https://www.google.com/generate_204"
@@ -305,7 +314,9 @@ proxy-groups:
 
   - name: "台湾节点"
     type: "select"
-    include-all: true
+    include-all: false
+    use:
+      - MyNodeProvider
     filter: "(?i)台|新北|彰化|TW|Taiwan"
     interval: 300
     timeout: 3000
@@ -317,7 +328,9 @@ proxy-groups:
 
   - name: "狮城节点"
     type: "select"
-    include-all: true
+    include-all: false
+    use:
+      - MyNodeProvider
     filter: "(?i)新加坡|狮城|SG|Singapore"
     interval: 300
     timeout: 3000
@@ -329,7 +342,9 @@ proxy-groups:
 
   - name: "韩国节点"
     type: "select"
-    include-all: true
+    include-all: false
+    use:
+      - MyNodeProvider
     filter: "(?i)KR|Korea|KOR|首尔|韩|韓"
     interval: 300
     timeout: 3000
@@ -341,7 +356,9 @@ proxy-groups:
 
   - name: "英国节点"
     type: "select"
-    include-all: true
+    include-all: false
+    use:
+      - MyNodeProvider
     filter: "🇬🇧|英国|英|英格兰|UK|United Kingdom"
     interval: 300
     timeout: 3000
@@ -364,18 +381,6 @@ proxy-groups:
     hidden: false
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png"
     
-  - name: "豆包"
-    type: "select"
-    proxies: ["DIRECT", "HK Node", "TW Node", "US Node", "全球节点"]
-    include-all: false
-    exclude-filter: "^(?!^(DIRECT|全球节点|HK Node|TW Node|US Node)$).*$"
-    interval: 300
-    timeout: 3000
-    url: "http://connectivitycheck.gstatic.com/generate_204"
-    lazy: true
-    max-failed-times: 3
-    hidden: false
-    icon: "https://raw.githubusercontent.com/ld8093/App-icon/refs/heads/main/豆包.PNG"
 
   - name: "Apple"
     type: "select"
@@ -390,18 +395,6 @@ proxy-groups:
     hidden: false
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg"
 
-  - name: "元宝"
-    type: "select"
-    proxies: ["DIRECT", "HK Node", "TW Node", "US Node", "全球节点"]
-    include-all: false
-    exclude-filter: "^(?!^(DIRECT|全球节点|HK Node|TW Node|US Node)$).*$"
-    interval: 300
-    timeout: 3000
-    url: "http://connectivitycheck.gstatic.com/generate_204"
-    lazy: true
-    max-failed-times: 3
-    hidden: false
-    icon: "https://raw.githubusercontent.com/ld8093/App-icon/refs/heads/main/元宝.PNG"
 
   - name: "抖音"
     type: "select"
@@ -553,19 +546,22 @@ proxy-groups:
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
 
 rules:
+  - "RULE-SET,private,DIRECT"
   - "RULE-SET,Advertising,REJECT"
   - "RULE-SET,REJECT,REJECT"
-  - "RULE-SET,private,DIRECT"
-  - "RULE-SET,Yuanbao,元宝"
-  - "RULE-SET,Doubao,豆包"  
+  - "PROCESS-NAME-REGEX,(?i)^(com\\.larus\\.nova|doubao.*)$,DIRECT"
+  - "DOMAIN-SUFFIX,ibyteimg.com,TikTok"
+  - "RULE-SET,Yuanbao,DIRECT"
+  - "RULE-SET,Doubao,DIRECT"
   - "RULE-SET,Gemini,Gemini"
+  - "RULE-SET,YouTube,YouTube"
   - "RULE-SET,Google,Google"
   - "RULE-SET,GitHub,GitHub"
   - "RULE-SET,ChatGPT,ChatGPT"
-  - "RULE-SET,YouTube,YouTube"
   - "RULE-SET,Telegram,Telegram"
   - "RULE-SET,X,X"
   - "RULE-SET,Facebook,Facebook"
+  - "RULE-SET,DouYin,抖音"
   - "RULE-SET,TikTok,TikTok"
   - "RULE-SET,foreign,全球节点"
   - "RULE-SET,icloud,DIRECT"
@@ -573,7 +569,6 @@ rules:
   - "RULE-SET,Microsoft,DIRECT"
   - "RULE-SET,Download,DIRECT"
   - "RULE-SET,direct,DIRECT"
-  - "RULE-SET,DouYin,抖音"
   - "RULE-SET,WeChat,WeChat"
   - "RULE-SET,MyDirect,DIRECT"
   - "RULE-SET,ChinaMedia,DIRECT"
