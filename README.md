@@ -31,7 +31,7 @@
 | `service/ninebot-clash.list` | 九号出行直连清单（Clash） |
 | `service/ninebot-loon.list` | 九号出行直连清单（Loon） |
 | `service/ninebot-shadowrocket.list` | 九号出行直连清单（Shadowrocket） |
-| `service/cmcc-cloud.list` | 中国移动云盘直连清单 |
+| `service/china-mobile.list` | 中国移动直连清单（含云盘 / 移动爱家 / 中国移动 App） |
 
 ### Shadowrocket/ 配置
 
