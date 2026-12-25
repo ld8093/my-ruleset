@@ -7,17 +7,11 @@ DOMAIN,cnnx-omsgw.ninebot.com,DIRECT
 DOMAIN,api-passport-bj.ninebot.com,DIRECT
 DOMAIN,avatar-cn.ninebot.com,DIRECT
 DOMAIN,oms-oss-public.ninebot.com,DIRECT
-DOMAIN,api5-bj.ninebot.cn,DIRECT
 DOMAIN,account-bj.ninebot.com,DIRECT
 DOMAIN,account.ninebot.com,DIRECT
 DOMAIN,sso.ninebot.com,DIRECT
-DOMAIN,app.ninebot.cn,DIRECT
 DOMAIN,app.ninebot.com,DIRECT
 DOMAIN,webdeveloper.ninebot.com,DIRECT
 DOMAIN,developer-home.ninebot.com,DIRECT
 DOMAIN,www.ninebot.com,DIRECT
-DOMAIN,app-file-cdn.ninebot.cn,DIRECT
-DOMAIN,app-image-cdn.ninebot.cn,DIRECT
-DOMAIN,app-public-cdn.ninebot.cn,DIRECT
-DOMAIN,app-video-cdn.ninebot.cn,DIRECT
 DOMAIN-SUFFIX,ninebot.cn,DIRECT
