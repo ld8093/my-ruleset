@@ -573,7 +573,6 @@ rules:
   - "RULE-SET,MyDirect,DIRECT"
   - "RULE-SET,ChinaMedia,DIRECT"
   - "RULE-SET,ChinaDomain,DIRECT"
-  - "RULE-SET,ChinaMedia,DIRECT"
   - "GEOSITE,CN,DIRECT"
   - "GEOIP,CN,DIRECT"
   - "RULE-SET,gfw,全球节点"
