@@ -1,0 +1,34 @@
+# NAME: 自用foreign域名收集
+# AUTHOR: ld8093
+# REPO: https://github.com/ld8093/my-ruleset
+# UPDATED: 2026-11-28 23:59:39
+# 不喜勿喷，请勿使用并退出此配置。
+
+DOMAIN,www.ios-repo-updates.com
+DOMAIN,wiki.metacubex.one
+DOMAIN,pluginhub.kelee.one
+DOMAIN,whatshub.top
+DOMAIN,mihomo.party
+DOMAIN,www.mediafire.com
+DOMAIN,www.wogg.net
+DOMAIN,www.dvyt.com
+DOMAIN-KEYWORD,altstore.io
+DOMAIN-KEYWORD,uptodown
+DOMAIN-KEYWORD,greasyfork.org
+DOMAIN-KEYWORD,gitlab.com
+DOMAIN-KEYWORD,is.gd
+DOMAIN-KEYWORD,makeding
+DOMAIN-KEYWORD,ipcheck
+DOMAIN-KEYWORD,mumuplayer
+DOMAIN-KEYWORD,android-x86
+DOMAIN-KEYWORD,sourceforge
+DOMAIN-KEYWORD,cdromance.org
+DOMAIN-KEYWORD,psv4.vkuserphoto.ru
+DOMAIN-KEYWORD,vk.com
+DOMAIN-KEYWORD,vk.ru
+DOMAIN-KEYWORD,psv4.userapi.com
+DOMAIN-KEYWORD,appstorrent.ru
+DOMAIN-KEYWORD,workers.dev
+DOMAIN-KEYWORD,sub-store
+DOMAIN-KEYWORD,yandex
+DOMAIN-KEYWORD,apk.tw
