@@ -207,7 +207,7 @@ rule-providers:
     format: text
     interval: 86400
     behavior: classical
-    url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/rules/direct/MyDirect.list"
+    url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/Clash/rules/MyDirect.list"
     path: "./ruleset/ld8093/direct.list"
   Gemini:
     type: http
@@ -221,7 +221,7 @@ rule-providers:
     format: text
     interval: 86400
     behavior: classical
-    url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/rules/foreign/foreign.list"
+    url: "https://raw.githubusercontent.com/ld8093/my-ruleset/refs/heads/main/Clash/rules/foreign.list"
     path: "./ruleset/ld8093/foreign.list"
 
 # 代理组 (来自 tun.txt 中的 proxy-groups)
